@@ -442,3 +442,5 @@ logged with `measured: false`.
 ## License
 
 MIT © 2026 Sairam Ugge (GitHub: Sairam0000)
+
+Third-party material and its licences are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
